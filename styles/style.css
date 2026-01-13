@@ -1,0 +1,29 @@
+/* sub 1 */
+/* #c {
+    border: 5px solid purple;
+    display: block; /* horizontally centered with block + 0 auto*/
+    /* margin: 0 auto;
+}  */
+
+/* sub 2    */
+/* #c {
+    border: 2px solid green;
+    display: block;
+    margin: 0 auto;
+} */
+/* sub 3  */
+
+/* #c {
+    border: 5px dashed pink;
+    display:block;
+    margin: 0 auto;
+} */
+
+/* sub 4 */
+/* #c {
+    border: 5px solid pink;
+} */
+/* sub 5 */
+#c { 
+    display:block; 
+    margin:0 auto; }
